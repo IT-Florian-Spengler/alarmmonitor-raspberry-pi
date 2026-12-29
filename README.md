@@ -1,44 +1,53 @@
-# Remonitor: Alarmmonitor mit dem Raspberry Pi
+![Remonitor: Alarmmonitor fürs Gerätehaus mit Raspberry Pi und AMweb (AMweb in der Ruheansicht)](bilder/banner.png)
 
-Remonitor zeigt AMweb von Alamos im Vollbild auf einem Fernseher oder Monitor, zum Beispiel im Gerätehaus der Feuerwehr. Die Einrichtung läuft über ein Formular und einen Befehl am Raspberry Pi. Kostenlos und ohne Konto nutzbar.
+# Alarmmonitor mit dem Raspberry Pi
 
-**[Monitor einrichten](https://remonitor.florian-spengler.de/schnellstart)** | **[Ausführliche Anleitung](https://remonitor.florian-spengler.de/anleitung)**
+Remonitor zeigt AMweb von Alamos im Vollbild auf einem Fernseher, zum Beispiel im Gerätehaus der Feuerwehr. Sie füllen ein Formular aus und tippen am Raspberry Pi einen Befehl ein. Kostenlos und ohne Konto.
 
-<!-- Hier ein Foto oder Bildschirmfoto einfügen, ohne echte Einsatzdaten:
-![AMweb auf einem Fernseher mit Remonitor](bilder/remonitor.jpg) -->
+### [Monitor jetzt einrichten](https://remonitor.florian-spengler.de/schnellstart)
 
-## Funktionen
+[Ausführliche Anleitung](https://remonitor.florian-spengler.de/anleitung) · [Häufige Fragen](https://remonitor.florian-spengler.de/anleitung#fragen) · [Problem melden](../../issues)
 
-- AMweb im Vollbild, ohne Mauszeiger und Browserleisten
-- Meldet sich nach jedem Neustart selbst bei AMweb an
-- Schaltet den Bildschirm nach Zeitplan über HDMI-CEC ein und aus
-- Weckt den Bildschirm bei Alarm, ausgelöst aus dem FE2-Alarmablauf
-- Lädt eine hängende Seite neu und startet bei Bedarf Browser oder Gerät neu
-- Installiert wöchentlich Systemupdates und meldet Störungen auf Wunsch per E-Mail
+## Was Remonitor übernimmt
 
-## Voraussetzungen
+| Aufgabe | Was passiert |
+|---|---|
+| **Anmeldung** | Meldet sich nach jedem Neustart selbst bei AMweb an, ohne Tastatur |
+| **Bildschirm** | Schaltet den Fernseher nach Zeitplan über HDMI-CEC ein und aus |
+| **Weckruf** | Schaltet ihn bei Alarm wieder ein, ausgelöst aus dem FE2-Alarmablauf |
+| **Selbsthilfe** | Lädt eine hängende Seite neu, startet notfalls Browser oder Gerät neu |
+| **Wartung** | Installiert jede Woche Systemupdates |
+| **Meldungen** | Schickt Störungen auf Wunsch per E-Mail |
+
+## In drei Schritten zum Alarmmonitor
+
+1. **Karte schreiben.** Raspberry Pi OS Lite (64-bit) mit dem [Raspberry Pi Imager](https://www.raspberrypi.com/software/) auf die Speicherkarte bringen.
+2. **Formular ausfüllen.** Im [Schnellstart](https://remonitor.florian-spengler.de/schnellstart) die AMweb-Daten eintragen. Sie bekommen einen Befehl mit einem Code, der einmal gilt.
+3. **Befehl eintippen.** Nach dem Neustart erscheint AMweb auf dem Bildschirm.
+
+<details>
+<summary><b>Was Sie dafür brauchen</b></summary>
 
 - Raspberry Pi 4 (ab 2 GB) oder Raspberry Pi 5 mit offiziellem Netzteil
 - Speicherkarte ab 16 GB
 - Fernseher oder Monitor mit HDMI, am besten mit HDMI-CEC
+- USB-Tastatur und einen Rechner mit Kartenleser für die Einrichtung
 - AMweb-Lizenz und die Zugangsdaten aus FE2
 
-## Einrichtung
+</details>
 
-1. Raspberry Pi OS Lite (64-bit) mit dem Raspberry Pi Imager auf die Speicherkarte schreiben.
-2. Das [Formular](https://remonitor.florian-spengler.de/schnellstart) ausfüllen. Sie bekommen einen Befehl mit einem Code, der einmal gilt.
-3. Den Befehl am Raspberry Pi eintippen. Nach dem Neustart erscheint AMweb.
-
-## Quellcode
-
-Dieses Repository enthält die Beschreibung und nimmt Fragen und Fehlermeldungen auf. Der Quellcode der Plattform ist nicht öffentlich.
+> [!IMPORTANT]
+> Remonitor zeigt Alarme nur an. Es ist kein Alarmierungsweg und ersetzt keine Meldeempfänger, Sirenen oder Vorgaben der Leitstelle.
 
 ## Fragen und Fehler
 
-Bitte unter [Issues](../../issues) melden oder an kontakt@florian-spengler.de schreiben. **Keine Passwörter, AMweb-IDs, Weckruf-Adressen oder Einsatzdaten veröffentlichen**, auch nicht auf Bildschirmfotos. Es gibt keine Supportzusage.
+Schreiben Sie ein [Issue](../../issues) oder eine E-Mail an kontakt@florian-spengler.de. Es gibt keine Supportzusage.
 
-## Wichtig
+> [!CAUTION]
+> Issues sind öffentlich. Bitte keine Passwörter, AMweb-IDs, Weckruf-Adressen oder Einsatzdaten posten, auch nicht auf Bildschirmfotos.
 
-Remonitor zeigt Alarme nur an. Es ist kein Alarmierungsweg und ersetzt keine Meldeempfänger, Sirenen oder Vorgaben der Leitstelle.
+Der Quellcode der Plattform ist nicht öffentlich. Dieses Repository dient als Projektseite.
 
-Remonitor ist ein unabhängiges Projekt von [IT Florian Spengler](https://florian-spengler.de/) und kein Produkt der Alamos GmbH. AMweb, FE2 und Alamos sind Marken der Alamos GmbH.
+---
+
+<sub>Remonitor ist ein unabhängiges Projekt von <a href="https://florian-spengler.de/">IT Florian Spengler</a> und kein Produkt der Alamos GmbH. AMweb, FE2 und Alamos sind Marken der Alamos GmbH. <a href="https://florian-spengler.de/impressum/">Impressum</a></sub>
